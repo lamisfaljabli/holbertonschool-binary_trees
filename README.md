@@ -157,4 +157,4 @@ Function Prototypes
 ## Authors :black_nib:
 
 * __Raneem Tarik Alsaqat__ <[raneemts](https://github.com/raneemts)>
-* __Lamis Fahad Aljabli__ <[xtvkyx](https://github.com/xtvkyx)>
+* __Lamis Fahad Aljabli__ <[@Lamisfaljabli](https://github.com/Lamisfaljabli)>
